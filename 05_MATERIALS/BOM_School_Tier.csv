@@ -1,0 +1,17 @@
+Group,Content,Standard TWD,School TWD,Minimum TWD,What changes
+BOM-01,Base plate + frame,1140,1140,1140,unchanged
+BOM-02,Basswood / brass / CLT ply,2020,2020,2020,unchanged
+BOM-03,Cement skim,350,350,350,unchanged
+BOM-04,Birch ply 2.0 mm sheets,2250,1800,1800,1 spare ply sheet dropped
+BOM-05,Styrene + cladding,840,440,400,"cladding from basswood offcuts, PV from black card"
+BOM-06,Acrylic glazing + vinyl,1000,1000,850,unchanged
+BOM-07,Roof PV / terrace lot,200,0,0,black card instead of a separate lot
+BOM-08,Basswood sheet + figures,895,495,400,no scale figures
+BOM-09,"Site kit (trees, lamps, paint)",1440,470,150,"DIY trees, no lamps/benches/snow"
+BOM-10,Electronics,2378,2128,0,the 4000 K roll goes - the other three strips cover every zone
+BOM-11,Wire + connectors,1030,830,0,one wire colour set instead of four
+BOM-12,"Glue, paint, laser service",3180,1680,900,"laser cutting on the school machine, fewer glues"
+BOM-13,Tools (reusable),5000,800,500,"caliper, blades, multimeter only - the rest from the workshop"
+,subtotal,21723,13153,8510,
+,contingency,15 %,10 %,10 %,
+,TOTAL,24981,14468,9361,

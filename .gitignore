@@ -1,0 +1,12 @@
+# python
+__pycache__/
+*.pyc
+
+# generator scratch
+*.raw
+*.tmp
+
+# office / OS noise
+~$*
+Thumbs.db
+.DS_Store
